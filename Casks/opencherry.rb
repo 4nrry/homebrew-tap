@@ -2,11 +2,11 @@ cask "opencherry" do
   version "0.0.1"
 
   on_arm do
-    sha256 "REPLACE_WITH_SHA256_ARM"
+    sha256 "d9308192424fa3e509156e75f339f4e6c1b5639497573930b99c701a9f52de4f"
     url "https://github.com/4nrry/opencherry/releases/download/v#{version}/opencherry_#{version}_aarch64.dmg"
   end
   on_intel do
-    sha256 "REPLACE_WITH_SHA256_INTEL"
+    sha256 "5bf71b3e9a8479b46fd5c374d385bb7ef1d6646321b1d3ab4a8657fa23504169"
     url "https://github.com/4nrry/opencherry/releases/download/v#{version}/opencherry_#{version}_x64.dmg"
   end
 
